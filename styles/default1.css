@@ -1,0 +1,79 @@
+@charset "utf-8";
+/* CSS Document */
+*{
+	margin:auto;
+}
+
+.layout{
+	width:980px;
+	height:400px;
+	background-color:#441D16;
+}
+.khung{
+	width:780px;
+	height:400px;
+	background-color:deepskyblue;
+}
+.banner{
+	width:780px;
+	height:70px;
+	background-color:#441D16;
+}
+.chu{
+	float:left;
+	color:white;
+	padding:10px 10px 10px 10px;
+	font-weight:bold;
+}
+.chunho{
+	color:white;
+	padding-top:25px;
+	font-size:15px
+}
+.menu{
+	position:relative;
+	width:780px;
+	height:55px;
+	background-color:#3A180F;
+}
+.menu ul{
+	list-style: none;
+	padding:0px;
+	margin:0px;
+	padding-left:20px;
+}
+.menu ul li{
+	float:left;
+	color:White;
+	display:inline;
+	border-right:solid 2px;
+	padding-right: 20px;
+	padding-left: 20px;
+	margin-top:15px;
+	line-height:25px;
+}
+.menu ul li a{
+	text-decoration:none;
+	}
+
+.main{
+	width:780px;
+	height:275px;
+	background-color:#87A986;
+}
+.anh{
+	float:left;
+	margin-left:50px;
+	margin-top:50px;
+	padding-right:50px;
+}
+.chu2{
+	padding-top:50px;
+	color:aliceblue;
+	font-size:40px;
+}
+.chunho2{
+	padding-top:10px;
+	color:aliceblue;
+	width:450px;
+}
